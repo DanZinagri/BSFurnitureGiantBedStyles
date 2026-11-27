@@ -26,6 +26,7 @@
     <li>GM.Nautian.Style</li>
     <li>Resurrectionem.Romascita</li>
     <li>det.dwarvenstyle</li>
+    <li>am.mechanoidhivestyle</li>
   </loadAfter>
   <description>Ideology bed styles on giant beds.</description>
 </ModMetaData>
