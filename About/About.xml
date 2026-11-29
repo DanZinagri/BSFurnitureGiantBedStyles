@@ -27,6 +27,7 @@
     <li>Resurrectionem.Romascita</li>
     <li>det.dwarvenstyle</li>
     <li>am.mechanoidhivestyle</li>
+    <li>morton.StylesFrigid</li>
   </loadAfter>
   <description>Ideology bed styles on giant beds.</description>
 </ModMetaData>
