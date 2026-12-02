@@ -62,4 +62,18 @@
     </nomatch>
   </Operation>
 
+  <!-- Mechanoid Hive Style draws its royal pod's frame and lid from a comp it adds to RoyalBed. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RoyalBed"]/comps/li[@Class="MechanoidHiveStyle.CompProperties_PodBed"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/ThingDef[defName="BS_BigRoyalBed"]/comps/li[@Class="MechanoidHiveStyle.CompProperties_PodBed"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="BS_BigRoyalBed"]/comps</xpath>
+        <value>
+          <li Class="MechanoidHiveStyle.CompProperties_PodBed" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+
 </Patch>

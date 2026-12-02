@@ -542,7 +542,7 @@
             <graphicClass>Graphic_Multi</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>(1.83,3.355)</drawSize>
-            <drawOffset>(0,0,0.1)</drawOffset>
+            <drawOffset>(0,0,0.152)</drawOffset>
             <damageData>
               <rect>(0,0.05,1,1.95)</rect>
             </damageData>
@@ -675,7 +675,7 @@
             <graphicClass>Graphic_Multi</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>(3.273,3.273)</drawSize>
-            <drawOffset>(0,0,0.1)</drawOffset>
+            <drawOffset>(0,0,0.149)</drawOffset>
             <damageData>
               <rect>(0,0.05,1,1.95)</rect>
             </damageData>
@@ -709,7 +709,7 @@
             <graphicClass>Graphic_Multi</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>(1.83,3.355)</drawSize>
-            <drawOffset>(0,0,0.1)</drawOffset>
+            <drawOffset>(0,0,0.152)</drawOffset>
             <damageData>
               <rect>(0,0.05,1,1.95)</rect>
             </damageData>
@@ -743,7 +743,7 @@
             <graphicClass>Graphic_Multi</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>(1.83,3.355)</drawSize>
-            <drawOffset>(0,0,0.1)</drawOffset>
+            <drawOffset>(0,0,0.152)</drawOffset>
             <damageData>
               <rect>(0,0.05,1,1.95)</rect>
             </damageData>
@@ -777,7 +777,7 @@
             <graphicClass>Graphic_Multi</graphicClass>
             <shaderType>CutoutComplex</shaderType>
             <drawSize>(3.273,3.273)</drawSize>
-            <drawOffset>(0,0,0.1)</drawOffset>
+            <drawOffset>(0,0,0.149)</drawOffset>
             <damageData>
               <rect>(0,0.05,1,1.95)</rect>
             </damageData>

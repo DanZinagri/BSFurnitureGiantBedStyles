@@ -69,5 +69,104 @@
       </value>
     </match>
   </Operation>
+  <!-- MR_Mechhive: RoyalBed style MR_Mechhive_RoyalBed -> BS_BigRoyalBed -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingStyleDef[defName="MR_Mechhive_RoyalBed"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs</xpath>
+      <value>
+        <ThingStyleDef>
+          <defName>DZBS_Giant_MR_Mechhive_RoyalBed</defName>
+          <overrideLabel>prestige pod</overrideLabel>
+          <uiIconPath>Things/Building/MR_RoyalBed/RoyalBedMenuIcon</uiIconPath>
+          <graphicData>
+            <texPath>Things/Building/MR_RoyalBed/RoyalBed</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>(3.273,3.273)</drawSize>
+            <drawOffset>(0,0,0.149)</drawOffset>
+            <damageData>
+              <rect>(0.1,0.05,2,1.9)</rect>
+            </damageData>
+          </graphicData>
+          <modExtensions>
+            <li Class="MechanoidHiveStyle.PodBed">
+              <frame>
+                <texPath>Things/Building/MR_RoyalBed/RoyalBedFrame</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <drawSize>(3.273,3.273)</drawSize>
+                <drawOffset>(0,0,0.149)</drawOffset>
+              </frame>
+              <lidClosed>
+                <texPath>Things/Building/MR_RoyalBed/RoyalBedLidClosed</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <shaderType>Transparent</shaderType>
+                <drawSize>(3.273,3.273)</drawSize>
+                <drawOffset>(0,0,0.149)</drawOffset>
+              </lidClosed>
+              <lidOpen>
+                <texPath>Things/Building/MR_RoyalBed/RoyalBedLidOpen</texPath>
+                <graphicClass>Graphic_Multi</graphicClass>
+                <shaderType>Transparent</shaderType>
+                <drawSize>(3.273,3.273)</drawSize>
+                <drawOffset>(0,0,0.149)</drawOffset>
+              </lidOpen>
+              <frameStep>2</frameStep>
+              <lidStep>3</lidStep>
+            </li>
+          </modExtensions>
+        </ThingStyleDef>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StyleCategoryDef[defName="MR_Mechhive"]/thingDefStyles/li[styleDef="MR_Mechhive_RoyalBed"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StyleCategoryDef[defName="MR_Mechhive"]/thingDefStyles</xpath>
+      <value>
+        <li>
+          <thingDef>BS_BigRoyalBed</thingDef>
+          <styleDef>DZBS_Giant_MR_Mechhive_RoyalBed</styleDef>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <!-- MR_Mechhive: HospitalBed style MR_Mechhive_HospitalBed -> BS_BigHospitalBed -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingStyleDef[defName="MR_Mechhive_HospitalBed"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs</xpath>
+      <value>
+        <ThingStyleDef>
+          <defName>DZBS_Giant_MR_Mechhive_HospitalBed</defName>
+          <overrideLabel>recovery platform</overrideLabel>
+          <graphicData>
+            <texPath>Things/Building/MR_HospitalBed/HospitalBed</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>(3.05,3.05)</drawSize>
+            <damageData>
+              <rect>(0,0.05,1,1.95)</rect>
+            </damageData>
+          </graphicData>
+          <modExtensions>
+            <li Class="MechanoidHiveStyle.ShowSleeperBody" />
+          </modExtensions>
+        </ThingStyleDef>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StyleCategoryDef[defName="MR_Mechhive"]/thingDefStyles/li[styleDef="MR_Mechhive_HospitalBed"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StyleCategoryDef[defName="MR_Mechhive"]/thingDefStyles</xpath>
+      <value>
+        <li>
+          <thingDef>BS_BigHospitalBed</thingDef>
+          <styleDef>DZBS_Giant_MR_Mechhive_HospitalBed</styleDef>
+        </li>
+      </value>
+    </match>
+  </Operation>
 
 </Patch>
